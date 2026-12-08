@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+*.egg-info/
+dist/
+build/
+.streamlit/secrets.toml
+artifacts/random_forest.pkl
+diabetes_data.csv
